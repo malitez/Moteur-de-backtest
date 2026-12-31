@@ -2,4 +2,4 @@
 .*
 *.csv
 *.json
-/Cargo.toml/Cargo.lock
+Cargo.lock
