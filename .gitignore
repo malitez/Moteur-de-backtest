@@ -1,6 +1,0 @@
-/target
-.*
-*.csv
-*.json
-Cargo.lock
-.gitignore
